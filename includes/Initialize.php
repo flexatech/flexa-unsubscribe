@@ -5,6 +5,7 @@ use FlexaUnsubscribe\Utils\SingletonTrait;
 use FlexaUnsubscribe\Register\RegisterFacade;
 use FlexaUnsubscribe\Engine\Admin\Settings as AdminSettings;
 use FlexaUnsubscribe\Engine\RestAPI;
+use FlexaUnsubscribe\Engine\DeactivationSurvey;
 
 if (!defined('ABSPATH')) exit;
 
@@ -24,5 +25,9 @@ class Initialize {
         RegisterFacade::get_instance();
         AdminSettings::get_instance();
         RestAPI::get_instance();
+
+        // Deactivation feedback survey (Plugins screen only, best-effort,
+        // never blocks deactivation).
+        DeactivationSurvey::get_instance();
     }
 }

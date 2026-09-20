@@ -4,7 +4,7 @@ Tags: unsubscribe, email, mailing list, gdpr, opt-out
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.1.9
+Stable tag: 3.2.0
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,23 @@ Full user guide, technical reference, and REST API documentation are hosted at:
 https://unsubscribe-doc.flexacommerce.com/
 
 A "Documentation" link is also added to the plugin row on the **Plugins** screen for one-click access from inside WordPress.
+
+== External services ==
+
+Your unsubscribe records, blocked-email log, and settings stay in your own WordPress database. The plugin connects to one external service, and only in the admin, for the reason below.
+
+= Deactivation feedback (Flexa Product Intelligence) =
+
+When you go to deactivate Flexa Unsubscribe on the Plugins screen, a short optional survey asks why. It is served by Flexa's product intelligence service at https://product-intelligence.flexacommerce.com. It runs only on `wp-admin/plugins.php`, never on the front end, and never blocks deactivation.
+
+What is sent, and when:
+
+* On opening the Plugins screen: a request to `/api/v1/config` (product slug and tier) to load the survey configuration. Cached for 6 hours.
+* When you deactivate or interact with the survey: the reason you pick and any optional message you type, sent to `/api/v1/deactivations`, `/api/v1/events`, `/api/v1/feedback`, `/api/v1/feature-requests`, `/api/v1/recovery-events`.
+
+Every request includes an anonymous per-site identifier (a random UUID), the plugin version and tier, and by default your WordPress/PHP version and locale. No email, site domain, user identity or raw IP is collected. Turn environment off with `add_filter( 'flexa_unsubscribe/deactivation_survey/config', fn( $c ) => array( 'collect_environment' => false ) + $c );` and disable the whole survey with `add_filter( 'flexa_unsubscribe/deactivation_survey/enabled', '__return_false' );`.
+
+Service terms and privacy policy: https://flexacommerce.com/pages/terms and https://flexacommerce.com/pages/privacy
 
 == Installation ==
 
@@ -84,6 +101,9 @@ Example: add_action( 'flexa_unsubscribe_unsubscribed', 'my_sync_optout', 10, 2 )
 6. **Blocked Emails** - audit log of send attempts that were stopped because the recipient had opted out - it is not the opt-out list itself.
 
 == Changelog ==
+
+= 3.2.0 =
+* **New:** an optional deactivation feedback survey. If you deactivate the plugin, a short survey asks why, so we know what to improve. It is entirely optional, admin-only, and never blocks or delays deactivation. See the External services section for exactly what is sent and how to turn it off.
 
 = 3.1.9 =
 * **Compatibility:** Tested against WordPress 7.1 and bumped "Tested up to" to 7.1. No code changes were required - the plugin's admin app (Radix + Tailwind, `@wordpress/i18n` only) is unaffected by the 7.1 `@wordpress/components` and jQuery UI updates, and the plugin does not touch the post editor, media processing, or the editor toolbar.
