@@ -15,7 +15,7 @@ if (!defined('ABSPATH')) exit;
  * Invoked once from the root plugin file on `plugins_loaded`.
  * The legacy procedural `includes/*.php` files continue to run
  * in parallel - this class is purely additive until they're
- * removed.
+ * removed..
  */
 class Initialize {
     use SingletonTrait;
@@ -27,7 +27,7 @@ class Initialize {
         RestAPI::get_instance();
 
         // Deactivation feedback survey (Plugins screen only, best-effort,
-        // never blocks deactivation).
+        // never blocks deactivation)
         DeactivationSurvey::get_instance();
     }
 }

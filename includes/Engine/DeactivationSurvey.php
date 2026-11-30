@@ -23,6 +23,12 @@ final class DeactivationSurvey {
     /** Central platform base URL (no trailing slash). */
     private const API_URL = 'https://product-intelligence.flexacommerce.com';
 
+
+    /**
+     * Where the modal's "Get help" link points. One address for every Flexa
+     * plugin, so the link means the same thing wherever a user meets it.
+     */
+    private const SUPPORT_URL = 'https://flexacommerce.com/support';
     /**
      * Put this plugin's copy of the SDK on the ballot.
      *
@@ -66,6 +72,7 @@ final class DeactivationSurvey {
                     'version'     => FLEXA_TECH_SU_VERSION,
                     'plugin_file' => plugin_basename(FLEXA_TECH_SU_PATH . 'flexa-unsubscribe.php'),
                     'api_url'     => self::API_URL,
+                    'support_url' => self::SUPPORT_URL,
                 )
             )
         );
