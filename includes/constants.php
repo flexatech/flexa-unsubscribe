@@ -8,7 +8,7 @@ if (!defined('ABSPATH')) exit;
 // Plugin paths
 define('FLEXA_TECH_SU_PATH', plugin_dir_path(dirname(__FILE__)));
 define('FLEXA_TECH_SU_URL', plugin_dir_url(dirname(__FILE__)));
-define('FLEXA_TECH_SU_VERSION', '3.2.0');
+define('FLEXA_TECH_SU_VERSION', '3.2.1');
 
 // Public documentation site. Linked from the plugins-list row
 // (see flexa-unsubscribe.php) and the readme. Single source of
