@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Flexa Unsubscribe 3.1.1\n"
+"Project-Id-Version: Flexa Unsubscribe 3.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/flexa-unsubscribe\n"
-"Last-Translator: flexatech\n"
-"Language-Team: flexatech\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-05-20T07:16:29+00:00\n"
+"POT-Creation-Date: 2026-10-07T03:59:08+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.10.0\n"
 "X-Domain: flexa-unsubscribe\n"
@@ -29,18 +29,17 @@ msgstr ""
 msgid "flexatech"
 msgstr ""
 
-#: flexa-unsubscribe.php:99
+#: flexa-unsubscribe.php:101
 #: assets/dist/admin/js/main.js:1
 #: assets/dist/admin/js/main.js:23
 msgid "Settings"
 msgstr ""
 
-#: flexa-unsubscribe.php:104
-#: includes/Engine/Admin/Support.php:68
+#: flexa-unsubscribe.php:106
 msgid "Documentation"
 msgstr ""
 
-#: flexa-unsubscribe.php:119
+#: flexa-unsubscribe.php:121
 msgid "View documentation"
 msgstr ""
 
@@ -122,19 +121,19 @@ msgid "Could not read the uploaded CSV file."
 msgstr ""
 
 #. translators: %d: maximum rows allowed per import.
-#: includes/Controllers/ImportUnsubscribesRestController.php:147
+#: includes/Controllers/ImportUnsubscribesRestController.php:148
 msgid "The CSV has too many rows. Maximum is %d."
 msgstr ""
 
-#: includes/Controllers/ImportUnsubscribesRestController.php:168
+#: includes/Controllers/ImportUnsubscribesRestController.php:169
 msgid "Missing email."
 msgstr ""
 
-#: includes/Controllers/ImportUnsubscribesRestController.php:188
+#: includes/Controllers/ImportUnsubscribesRestController.php:189
 msgid "Invalid email address."
 msgstr ""
 
-#: includes/Controllers/ImportUnsubscribesRestController.php:201
+#: includes/Controllers/ImportUnsubscribesRestController.php:202
 msgid "The CSV file is empty."
 msgstr ""
 
@@ -151,76 +150,76 @@ msgstr ""
 msgid "Failed to delete reason."
 msgstr ""
 
-#: includes/Controllers/SaveReasonRestController.php:64
-#: includes/Controllers/SaveReasonRestController.php:73
+#: includes/Controllers/SaveReasonRestController.php:65
+#: includes/Controllers/SaveReasonRestController.php:74
 msgid "Missing or invalid token."
 msgstr ""
 
 #: includes/Controllers/SettingsRestController.php:40
-#: includes/core.php:262
+#: includes/core.php:288
 msgid "No longer want to receive these emails?"
 msgstr ""
 
 #: includes/Controllers/SettingsRestController.php:41
-#: includes/core.php:266
-#: includes/Engine/Admin/Settings.php:51
-#: includes/Engine/Admin/Settings.php:52
+#: includes/core.php:292
+#: includes/Engine/Admin/Settings.php:45
+#: includes/Engine/Admin/Settings.php:46
 #: templates/unsubscribe-page.php:93
 #: assets/dist/admin/js/main.js:1
 #: assets/dist/admin/js/main.js:23
 msgid "Unsubscribe"
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:100
+#: includes/Controllers/SettingsRestController.php:98
 #: templates/unsubscribe-page.php:33
 msgid "Unsubscribed"
 msgstr ""
 
 #. translators: {email} is a literal placeholder, replaced with the recipient's address. Keep it as-is.
-#: includes/Controllers/SettingsRestController.php:102
+#: includes/Controllers/SettingsRestController.php:100
 #: templates/unsubscribe-page.php:35
 msgid "Email {email} is removed."
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:103
+#: includes/Controllers/SettingsRestController.php:101
 #: templates/unsubscribe-page.php:36
 msgid "Submit Feedback"
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:104
+#: includes/Controllers/SettingsRestController.php:102
 #: templates/unsubscribe-page.php:37
 msgid "Thank you for your feedback!"
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:105
+#: includes/Controllers/SettingsRestController.php:103
 #: templates/unsubscribe-page.php:38
 msgid "We greatly appreciate your input and will use this information to improve our content in the future."
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:106
+#: includes/Controllers/SettingsRestController.php:104
 #: templates/resubscribe-page.php:31
 #: templates/unsubscribe-page.php:39
 msgid "Back to Home Page"
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:107
+#: includes/Controllers/SettingsRestController.php:105
 #: templates/resubscribe-page.php:32
 #: templates/unsubscribe-page.php:40
 msgid "We're Sorry, This Link Is No Longer Valid"
 msgstr ""
 
 #. translators: <br> is an HTML line break; keep it in the translation.
-#: includes/Controllers/SettingsRestController.php:109
+#: includes/Controllers/SettingsRestController.php:107
 #: templates/unsubscribe-page.php:42
 msgid "The unsubscribe link you used appears to be invalid or has expired.<br>If you believe this is a mistake, please try again or contact our support team for assistance."
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:110
+#: includes/Controllers/SettingsRestController.php:108
 #: templates/resubscribe-page.php:29
 msgid "Successfully Re-subscribed!"
 msgstr ""
 
-#: includes/Controllers/SettingsRestController.php:111
+#: includes/Controllers/SettingsRestController.php:109
 #: templates/resubscribe-page.php:30
 msgid "You have been successfully re-subscribed. You will start receiving emails again."
 msgstr ""
@@ -242,79 +241,107 @@ msgid "Content not relevant"
 msgstr ""
 
 #: includes/database.php:104
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:329
 #: templates/unsubscribe-page.php:120
 msgid "Other"
 msgstr ""
 
-#: includes/database.php:714
+#: includes/database.php:759
 msgid "No reason provided"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:43
-#: includes/Engine/Admin/Support.php:44
-#: includes/Engine/Admin/Support.php:60
-msgid "Support"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:321
+msgid "I no longer need it"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:63
-msgid "Thanks for using Flexa Unsubscribe. Below are the channels for documentation, custom development, and direct contact."
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:322
+msgid "It's missing a feature I need"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:70
-msgid "Full user guide, REST API reference, and the changelog are hosted on the documentation site:"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:323
+msgid "Something isn't working"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:74
-msgid "Open documentation"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:324
+msgid "It conflicts with another plugin/theme"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:85
-msgid "Need a custom build?"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:325
+msgid "It's too difficult to use"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:87
-msgid "Beyond what this plugin ships with, the team behind Flexa Unsubscribe takes on custom WordPress and WooCommerce work - bespoke booking systems, headless storefronts, plugin development, performance and rescue projects."
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:326
+msgid "It's affecting performance"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:90
-msgid "Custom WooCommerce extensions and integrations"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:327
+msgid "I found a better alternative"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:91
-msgid "Headless / API-driven storefronts"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:328
+msgid "I'm troubleshooting"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:92
-msgid "Multi-resource booking, scheduling, allocation systems"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:336
+msgid "Before you go…"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:93
-msgid "Site rescues, refactors, and deploy-pipeline setup"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:337
+msgid "What made you deactivate this plugin?"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:97
-msgid "See services &amp; pricing"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:338
+msgid "Skip & deactivate"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:104
-msgid "Direct contact"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:339
+#: assets/dist/admin/js/main.js:1
+#: assets/dist/admin/js/main.js:3
+msgid "Cancel"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:106
-msgid "WhatsApp is the fastest channel - usually a same-day reply during UTC+7 business hours. Lead with a one-paragraph problem statement; you do not need to have it scoped before reaching out."
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:340
+msgid "Deactivate"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:109
-msgid "WhatsApp:"
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:341
+msgid "Deactivate anyway"
 msgstr ""
 
-#: includes/Engine/Admin/Support.php:115
-msgid "Prefer email, Telegram, Signal, or a scheduled call? Mention it in the first message and we will switch."
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:342
+msgid "Get help"
 msgstr ""
 
-#. translators: %s: plugin version number
-#: includes/Engine/Admin/Support.php:123
-msgid "Flexa Unsubscribe v%s - by flexatech."
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:343
+msgid "Notify me if you add it"
+msgstr ""
+
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:344
+msgid "What feature are you looking for?"
+msgstr ""
+
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:345
+msgid "What went wrong?"
+msgstr ""
+
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:346
+msgid "Which plugin or theme is it conflicting with?"
+msgstr ""
+
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:347
+msgid "What was difficult to use?"
+msgstr ""
+
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:348
+msgid "What alternative are you using?"
+msgstr ""
+
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:349
+msgid "Anything you would like to share?"
+msgstr ""
+
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:350
+msgid "Optional"
 msgstr ""
 
 #. translators: <br> is an HTML line break; keep it in the translation.
@@ -366,11 +393,6 @@ msgstr ""
 
 #: assets/dist/admin/js/main.js:1
 msgid "Close"
-msgstr ""
-
-#: assets/dist/admin/js/main.js:1
-#: assets/dist/admin/js/main.js:3
-msgid "Cancel"
 msgstr ""
 
 #: assets/dist/admin/js/main.js:1

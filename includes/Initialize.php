@@ -5,6 +5,7 @@ use FlexaUnsubscribe\Utils\SingletonTrait;
 use FlexaUnsubscribe\Register\RegisterFacade;
 use FlexaUnsubscribe\Engine\Admin\Settings as AdminSettings;
 use FlexaUnsubscribe\Engine\RestAPI;
+use FlexaUnsubscribe\Engine\DeactivationSurvey;
 
 if (!defined('ABSPATH')) exit;
 
@@ -14,7 +15,7 @@ if (!defined('ABSPATH')) exit;
  * Invoked once from the root plugin file on `plugins_loaded`.
  * The legacy procedural `includes/*.php` files continue to run
  * in parallel - this class is purely additive until they're
- * removed.
+ * removed..
  */
 class Initialize {
     use SingletonTrait;
@@ -24,5 +25,9 @@ class Initialize {
         RegisterFacade::get_instance();
         AdminSettings::get_instance();
         RestAPI::get_instance();
+
+        // Deactivation feedback survey (Plugins screen only, best-effort,
+        // never blocks deactivation)
+        DeactivationSurvey::get_instance();
     }
 }

@@ -22,6 +22,7 @@ package.json
 package-lock.json
 pnpm-lock.yaml
 release.sh
+makepot.sh
 flexa-unsubscribe.zip
 build/
 

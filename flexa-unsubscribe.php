@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Flexa Unsubscribe
  * Description: Professional email unsubscribe management with HMAC tokens, auto-append logic, and CSV import/export.
- * Version: 3.1.9
+ * Version: 3.2.0
  * Author: flexatech
  * Text Domain: flexa-unsubscribe
  * Requires at least: 5.8
@@ -46,6 +46,13 @@ require_once FLEXA_TECH_SU_PATH . 'includes/admin.php';
 // runs, so an explicit call is redundant and flagged by Plugin Check.
 // JS string translations are still wired up per-handle via
 // wp_set_script_translations() in the Register\* classes.
+
+// Deactivation Intelligence SDK. Offered here, at file-load time, rather than
+// from the boot sequence: the SDK is a single global class shared by every
+// Flexa plugin on the site, and its loader picks the newest bundled copy at
+// `plugins_loaded`, so a copy registered later than that has already lost the
+// vote. The survey's own config is set up in Engine\DeactivationSurvey.
+\FlexaUnsubscribe\Engine\DeactivationSurvey::preload();
 
 // Activation hook
 register_activation_hook(__FILE__, 'flexa_tech_su_create_db');
